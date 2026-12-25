@@ -1,19 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" width="600" height="580">
+  <!-- Own drawing in the colours of the 2026-27 home shirt. No badge, sponsor or maker's marks. -->
   <defs>
-    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#b80310"/><stop offset=".22" stop-color="#e0101d"/><stop offset=".78" stop-color="#e0101d"/><stop offset="1" stop-color="#b80310"/></linearGradient>
-    <linearGradient id="s" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9e9ee"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#b3061a"/><stop offset=".2" stop-color="#d90f22"/><stop offset=".8" stop-color="#d90f22"/><stop offset="1" stop-color="#b3061a"/></linearGradient>
+    <linearGradient id="s" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8e8ee"/></linearGradient>
+    <pattern id="k" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M1 2h4M5.500 6h4" stroke="#a3041a" stroke-width="1.300" opacity=".45"/></pattern>
+    <pattern id="r" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#7d0b24"/><path d="M0 0L4 4" stroke="#b5122f" stroke-width="1.200"/></pattern>
+    <clipPath id="c"><path d="M112 28 Q150 66 188 28 L222 42 Q236 48 244 62 L284 122 L242 150 L213 112 Q208 190 214 268 Q150 280 86 268 Q92 190 87 112 L58 150 L16 122 L56 62 Q64 48 78 42 Z"/></clipPath>
   </defs>
   <ellipse cx="150" cy="279" rx="78" ry="6" fill="#000" opacity=".1"/>
-  <g stroke-linejoin="round" stroke-width="2">
-    <path d="M108 30 Q82 38 68 54 L16 118 L58 150 L90 116 Z" fill="url(#s)" stroke="#b9b8c2"/>
-    <path d="M192 30 Q218 38 232 54 L284 118 L242 150 L210 116 Z" fill="url(#s)" stroke="#b9b8c2"/>
-    <path d="M16 118 L58 150 L64 143 L22 110 Z" fill="#e0101d" stroke="#b80310"/>
-    <path d="M284 118 L242 150 L236 143 L278 110 Z" fill="#e0101d" stroke="#b80310"/>
-    <path d="M108 30 L122 24 Q150 58 178 24 L192 30 Q200 74 212 110 Q208 190 214 268 Q150 280 86 268 Q92 190 88 110 Q100 74 108 30 Z" fill="url(#b)" stroke="#9e020d"/>
+  <g clip-path="url(#c)">
+    <rect width="300" height="290" fill="url(#s)"/>
+    <!-- side panels -->
+    <path d="M87 112 L96 126 L104 280 H76 L86.500 150 Z M213 112 L204 126 L196 280 H224 L213.500 150 Z" fill="#7d0b24"/>
+    <!-- body -->
+    <path id="body" d="M108 20 L104 48 Q92 52 91 70 Q92 100 95 124 Q99 200 95 285 H205 Q201 200 205 124 Q208 100 209 70 Q208 52 196 48 L192 20 Z" fill="url(#b)"/>
+    <path d="M108 20 L104 48 Q92 52 91 70 Q92 100 95 124 Q99 200 95 285 H205 Q201 200 205 124 Q208 100 209 70 Q208 52 196 48 L192 20 Z" fill="url(#k)"/>
+    <!-- shoulder bands -->
+    <g fill="none" stroke-linecap="butt">
+      <path d="M104 36 Q72 44 60 74" stroke="#d90f22" stroke-width="5"/><path d="M100 46 Q80 52 70 80" stroke="#7d0b24" stroke-width="4"/>
+      <path d="M196 36 Q228 44 240 74" stroke="#d90f22" stroke-width="5"/><path d="M200 46 Q220 52 230 80" stroke="#7d0b24" stroke-width="4"/>
+    </g>
+    <!-- cuffs -->
+    <path d="M10 126 L56 156 L66 141 L24 111 Z M290 126 L244 156 L234 141 L276 111 Z" fill="url(#r)"/>
   </g>
-  <path d="M122 24 Q150 58 178 24" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
-  <path d="M122 24 Q150 58 178 24" fill="none" stroke="#e0101d" stroke-width="2"/>
-  <g fill="none" stroke="#8d020b" stroke-width="2" stroke-linecap="round" opacity=".35">
-    <path d="M100 150 Q108 190 102 240"/><path d="M200 150 Q192 190 198 240"/><path d="M128 238 Q150 246 172 238"/>
+  <path d="M112 28 Q150 66 188 28 L222 42 Q236 48 244 62 L284 122 L242 150 L213 112 Q208 190 214 268 Q150 280 86 268 Q92 190 87 112 L58 150 L16 122 L56 62 Q64 48 78 42 Z" fill="none" stroke="#8f8d99" stroke-width="1.500" stroke-linejoin="round"/>
+  <!-- collar -->
+  <path d="M108 25 Q150 14 192 25 L188 30 Q150 66 112 30 Z" fill="#5d081a"/>
+  <path d="M109 25 Q150 68 191 25" fill="none" stroke="#7d0b24" stroke-width="11"/>
+  <path d="M109 25 Q150 68 191 25" fill="none" stroke="#b5122f" stroke-width="7" stroke-dasharray="1.500 3"/>
+  <g fill="none" stroke="#7a0415" stroke-width="2" stroke-linecap="round" opacity=".3">
+    <path d="M112 160 Q118 200 112 244"/><path d="M188 160 Q182 200 188 244"/><path d="M130 246 Q150 253 170 246"/>
   </g>
 </svg>
